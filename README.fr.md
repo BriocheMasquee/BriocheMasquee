@@ -1,13 +1,4 @@
-<div align="center">
-
-  <img src="assets/fournil-masque.png" width="260" alt="">
-
-  # Brioche Masquée
-
-  Des outils non officiels, créés par un fan, pour le jeu de rôle sur table
-
-  🇬🇧 [English](README.md) · **🇫🇷 Français**
-</div>
+🇬🇧 [English](README.md) · **🇫🇷 Français**
 
 ## Pour Alchemy VTT
 
@@ -28,4 +19,4 @@
 | [Exploirateurs de bruines](https://github.com/BriocheMasquee/edb) | Système de jeu |
 | [Module Packer Extended](https://github.com/BriocheMasquee/module-packer-extended) | Extension VS Code qui fabrique des modules à partir de Markdown (bêta) |
 
-Ces projets ne sont pas affiliés aux éditeurs des jeux et des applications concernés.
+Ces projets sont non officiels, créés par un fan. Ils ne sont pas affiliés aux éditeurs des jeux et des applications concernés.

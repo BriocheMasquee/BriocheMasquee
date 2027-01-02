@@ -1,13 +1,4 @@
-<div align="center">
-
-  <img src="assets/fournil-masque.png" width="260" alt="">
-
-  # Brioche Masquée
-
-  Unofficial, fan-made tools for tabletop roleplaying games
-
-  **🇬🇧 English** · 🇫🇷 [Français](README.fr.md)
-</div>
+**🇬🇧 English** · 🇫🇷 [Français](README.fr.md)
 
 ## For Alchemy VTT
 
@@ -28,4 +19,4 @@
 | [Exploirateurs de bruines](https://github.com/BriocheMasquee/edb) | Game system |
 | [Module Packer Extended](https://github.com/BriocheMasquee/module-packer-extended) | VS Code extension that builds modules from Markdown (beta) |
 
-These projects are not affiliated with the publishers of the games and apps they are made for.
+These projects are unofficial and fan-made. They are not affiliated with the publishers of the games and apps they are made for.
