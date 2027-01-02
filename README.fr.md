@@ -2,7 +2,7 @@
 
 ## Pour Alchemy VTT
 
-**[A-Toolbox](https://github.com/BriocheMasquee/a-toolbox/blob/main/README.fr.md)** ouvre l'application de bureau d'Alchemy avec mes outils dedans. Dans votre navigateur, chaque outil s'installe séparément avec Tampermonkey.
+**[A-Toolbox](https://github.com/BriocheMasquee/a-toolbox/blob/main/docs/README.fr.md)** ouvre l'application de bureau d'Alchemy avec mes outils dedans. Dans votre navigateur, chaque outil s'installe séparément avec Tampermonkey.
 
 | Outil | Ce qu'il fait |
 |---|---|
